@@ -1,16 +1,24 @@
-## Hi there 👋
+# Salman Emin
 
-<!--
-**salmanemin/salmanemin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer | Web Technologies | Desktop Applications**
 
-Here are some ideas to get you started:
+I build software, explore technology, and turn ideas into practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Interested in software engineering and application development.
+- Working across web and desktop technologies.
+- Exploring open-source development.
+- Focused on learning, building, and improving.
+
+### Featured Work
+- [Salman Lab](https://salman-labs.vercel.app/)
+- [Portfolio](https://salman-emin-portfolio.vercel.app/)
+- [MDX Tool](https://github.com/salmanemin/MDXTool)
+
+### Connect
+- [GitHub](https://github.com/salmanemin)
+- [Instagram](https://instagram.com/salman__emin)
+
+---
+
+**Think. Divide. Apply.**
